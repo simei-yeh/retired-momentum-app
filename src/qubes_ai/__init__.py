@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from qubes-ai!")
+from qubes_ai.cli import main
+
+__all__ = ["main"]
